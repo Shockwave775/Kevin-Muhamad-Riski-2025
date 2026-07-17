@@ -23,12 +23,13 @@ portfolioItems.addEventListener("click", function(event) {
 
                 container.innerHTML = `
   <div class="vimeo-wrapper">
-      <iframe
-          src="https://player.vimeo.com/video/${id}?autoplay=0&muted=1&controls=1&loop=0"
-          allow="fullscreen; picture-in-picture"
-          loading="lazy"
-      ></iframe>
-  </div>
+    <iframe
+        src="https://www.youtube.com/embed/${id}?autoplay=0&mute=1&controls=1&rel=0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+        loading="lazy"
+    ></iframe>
+</div>
 `;
                 container.dataset.loaded = "true";
 
